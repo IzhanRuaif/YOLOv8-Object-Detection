@@ -125,4 +125,4 @@ if uploaded_image:
                 st.write(comparison_results[model_name]["Detected Classes"])
 
 st.sidebar.markdown("---")
-st.sidebar.markdown("💡 *Developed by Mohammed Salick* | Powered by [YOLOv8](https://ultralytics.com/) & [Streamlit](https://streamlit.io/)")
+st.sidebar.markdown("💡 *Developed by Mohammed Izhan* | Powered by [YOLOv8](https://ultralytics.com/) & [Streamlit](https://streamlit.io/)")
